@@ -21,11 +21,11 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 
 ## Games you can try
 
-### Arcade 50 · One game per day
+### Arcade 50 + Arcade 365
 
-<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/afe904ec988b8e6e6c813ada024b887e07646b28/challenge.svg" width="100%" alt="06 / 50 games · 02 / 50 releases">
+<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/408c9168a3ae98579db161e32c86b6e8885dbc4d/challenge.svg" width="100%" alt="006 / 415 games · 002 / 415 releases">
 
-[Browse the release log](ARCADE50.md) · New editions support English, French and Arabic.
+[Arcade 50 release log](ARCADE50.md) · New editions support English, French and Arabic.
 
 
 <!-- arcade-gallery:start -->
