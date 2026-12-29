@@ -4,6 +4,8 @@
 
 I'm a Digital Development student at OFPPT in Morocco. I build Android games with controls and instructions in Darija, the language I use every day.
 
+I build games and web applications with the help of AI tools while developing my programming skills through hands-on projects.
+
 My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm exploring how to make a robot walk around a chair when the phone has only scanned part of the room.
 
 ## Games you can try
