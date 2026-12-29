@@ -7,15 +7,15 @@
 
 <img src="coder.gif" align="right" width="38%" alt="Pixel art of a developer coding at night">
 
-I'm a Digital Development student at OFPPT in Morocco. I build Android games with controls and instructions in Darija, the language I use every day.
+I'm a Digital Development student at OFPPT in Morocco. I build Android games and web apps.
 
-I build games and web applications with the help of AI tools while developing my programming skills through hands-on projects.
+I use AI tools to help me build and debug my projects while I learn to code.
 
 My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm exploring how to make a robot walk around a chair when the phone has only scanned part of the room.
 
 <br clear="right">
 
-<img src="welcome.svg" width="100%" alt="Marhaba! An AI robot introduces Hamza and his projects in a terminal.">
+<img src="welcome-en.svg" width="100%" alt="Welcome! An AI robot introduces Hamza and his projects in a terminal.">
 
 <img src="current.svg" width="100%" alt="">
 
@@ -23,12 +23,12 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 
 ### Arcade 50 · One game per day
 
-<img src="challenge.svg" width="100%" alt="Arcade 50 game collection progress">
+<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/afe904ec988b8e6e6c813ada024b887e07646b28/challenge.svg" width="100%" alt="06 / 50 games · 02 / 50 releases">
 
 [Browse the release log](ARCADE50.md) · New editions support English, French and Arabic.
 
 
-<a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="23%" src="Atlas-card.gif" alt="Atlas-Rush gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="23%" src="Orbit-card.gif" alt="Orbit-Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="23%" src="Luma-card.gif" alt="Luma-Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="23%" src="Rift4-card.gif" alt="Rift-AR gameplay"></a>
+<a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="23%" src="Atlas-en.gif" alt="Atlas-Rush gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="23%" src="Orbit-en.gif" alt="Orbit-Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="23%" src="Luma-en.gif" alt="Luma-Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="23%" src="Rift4-en.gif" alt="Rift-AR gameplay"></a>
 
 *Atlas Rush · Orbit Siege · Luma Grid · Rift AR (training mode)*
 
@@ -55,7 +55,7 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 
 ## Developer journey
 
-**First year at OFPPT** · I’m studying Digital Development at ISTA Benguerir. I put my coursework to use by building small games that friends can test on Android.
+**First year at OFPPT** · I’m studying Digital Development at ISTA. I put my coursework to use by building small games that friends can test on Android.
 
 **Currently learning** · How to break a Python program into functions, model data in SQL and make web interfaces work on small screens.
 
@@ -69,7 +69,7 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 
 ## GitHub activity
 
-<img src="milestones.svg" width="100%" alt="Project milestones — four Android games, Darija controls and a daily GitHub Action">
+<img src="milestones-en.svg" width="100%" alt="Project milestones — offline Android games, three languages and a daily GitHub Action">
 
 <img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/main/stats.svg?v=monthly" width="100%" alt="Public repositories, stars, contributions, longest streak and monthly contributions">
 <img src="snake.svg" width="100%" alt="An animated snake follows active days on my GitHub contribution calendar">
@@ -84,9 +84,6 @@ If you try a game, open an issue in its repository. Tell me your phone model, An
 
 ![Profile views](https://komarev.com/ghpvc/?username=Mr-Hamoucha&color=5338ac&label=Profile+views)
 
-<img src="voyage.svg" width="100%" alt="An astronaut floats over neon waves above Benguerir, Morocco">
+<img src="voyage-en.svg" width="100%" alt="An astronaut floats over neon waves above Morocco">
 
 <img src="footer.svg" width="100%" alt="Mr-Hamoucha · Morocco">
-
-
-
