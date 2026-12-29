@@ -28,16 +28,24 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 [Browse the release log](ARCADE50.md) · New editions support English, French and Arabic.
 
 
-<a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="23%" src="Atlas-en.gif" alt="Atlas-Rush gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="23%" src="Orbit-en.gif" alt="Orbit-Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="23%" src="Luma-en.gif" alt="Luma-Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="23%" src="Rift4-en.gif" alt="Rift-AR gameplay"></a>
+<!-- arcade-gallery:start -->
 
-*Atlas Rush · Orbit Siege · Luma Grid · Rift AR (training mode)*
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Desert-Rally"><img width="31%" src="Desert-Rally.gif" alt="Desert Rally gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Neon-Drift"><img width="31%" src="Neon-Drift.gif" alt="Neon Drift gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="31%" src="Atlas-en.gif" alt="Atlas Rush gameplay"></a></p>
+
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="31%" src="Orbit-en.gif" alt="Orbit Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="31%" src="Luma-en.gif" alt="Luma Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="31%" src="Rift4-en.gif" alt="Rift AR gameplay"></a></p>
+
+*Tap a preview to open the project. Rift AR shows training mode.*
 
 | Android game | How it plays | Download |
 | --- | --- | --- |
-| [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR) | Explore how a phone camera can turn an ordinary room into an arena. The 3D modes combine ground robots and flying drones. | [Rift.apk](https://github.com/Mr-Hamoucha/Rift-AR/releases/latest/download/Rift.apk) |
+| [Desert Rally](https://github.com/Mr-Hamoucha/Desert-Rally) | Drag to collect yellow flags. Avoid the red rocks. | [APK](https://github.com/Mr-Hamoucha/Desert-Rally/releases/download/arcade50-v1/DesertRally.apk) |
+| [Neon Drift](https://github.com/Mr-Hamoucha/Neon-Drift) | Steer by dragging through the bends. Stay on the road. | [APK](https://github.com/Mr-Hamoucha/Neon-Drift/releases/download/arcade50-v1/NeonDrift.apk) |
 | [Atlas Rush](https://github.com/Mr-Hamoucha/Atlas-Rush) | Dodge traffic and time your nitro boosts on a sunset highway. | [Atlas.apk](https://raw.githubusercontent.com/Mr-Hamoucha/Atlas-Rush/main/Atlas.apk) |
 | [Orbit Siege](https://github.com/Mr-Hamoucha/Orbit-Siege) | Steer through enemy fire and fight a boss every third wave. | [Orbit.apk](https://raw.githubusercontent.com/Mr-Hamoucha/Orbit-Siege/main/Orbit.apk) |
 | [Luma Grid](https://github.com/Mr-Hamoucha/Luma-Grid) | Turn tiles to light every lamp in a growing circuit. | [Luma.apk](https://raw.githubusercontent.com/Mr-Hamoucha/Luma-Grid/main/Luma.apk) |
+| [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR) | Explore how a phone camera can turn an ordinary room into an arena. The 3D modes combine ground robots and flying drones. | [Rift.apk](https://github.com/Mr-Hamoucha/Rift-AR/releases/latest/download/Rift.apk) |
+
+<!-- arcade-gallery:end -->
 
 <img src="current.svg" width="100%" alt="">
 
@@ -87,3 +95,4 @@ If you try a game, open an issue in its repository. Tell me your phone model, An
 <img src="voyage-en.svg" width="100%" alt="An astronaut floats over neon waves above Morocco">
 
 <img src="footer.svg" width="100%" alt="Mr-Hamoucha · Morocco">
+
