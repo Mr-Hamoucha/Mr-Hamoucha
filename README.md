@@ -1,4 +1,4 @@
-<img src="banner-motion.gif" width="100%" alt="Mr-Hamoucha — Android games and web development in the Atlas Mountains">
+<img src="atlas-night.gif" width="100%" alt="Mr-Hamoucha — Android games and web development in the Atlas Mountains">
 <img src="typing.svg" width="100%" alt="Digital Development Student · Python Developer · Android Game Creator · Web Development Learner · AI Enthusiast · Building Projects with AI">
 
 # Hi, I'm Hamza 👋
@@ -15,9 +15,13 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 
 <br clear="right">
 
+<img src="welcome.svg" width="100%" alt="Marhaba! An AI robot introduces Hamza and his projects in a terminal.">
+
+<img src="current.svg" width="100%" alt="">
+
 ## Games you can try
 
-<a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="23%" src="Atlas.gif" alt="Atlas-Rush gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="23%" src="Orbit.gif" alt="Orbit-Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="23%" src="Luma.gif" alt="Luma-Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="23%" src="Rift4.gif" alt="Rift-AR gameplay"></a>
+<a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="23%" src="Atlas-card.gif" alt="Atlas-Rush gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="23%" src="Orbit-card.gif" alt="Orbit-Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="23%" src="Luma-card.gif" alt="Luma-Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="23%" src="Rift4-card.gif" alt="Rift-AR gameplay"></a>
 
 *Atlas Rush · Orbit Siege · Luma Grid · Rift AR (training mode)*
 
@@ -28,13 +32,19 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 | [Orbit Siege](https://github.com/Mr-Hamoucha/Orbit-Siege) | Steer through enemy fire and fight a boss every third wave. | [Orbit.apk](https://raw.githubusercontent.com/Mr-Hamoucha/Orbit-Siege/main/Orbit.apk) |
 | [Luma Grid](https://github.com/Mr-Hamoucha/Luma-Grid) | Turn tiles to light every lamp in a growing circuit. | [Luma.apk](https://raw.githubusercontent.com/Mr-Hamoucha/Luma-Grid/main/Luma.apk) |
 
+<img src="current.svg" width="100%" alt="">
+
 ## What I work with
+
+<img src="galaxy.svg" width="100%" alt="Programming skills orbit a rotating 3D MH monogram">
 
 <img src="skills.svg" width="100%" alt="HTML, CSS, JavaScript, Python, Java, MySQL, SQLite, Git, GitHub, VS Code, ChatGPT and Canvas">
 
 - **Android** · Java, WebView, ARCore and OpenGL ES
 - **Web** · HTML, CSS, JavaScript and Canvas
 - **Coursework** · Python, SQL and algorithms
+
+<img src="current.svg" width="100%" alt="">
 
 ## Developer journey
 
@@ -48,10 +58,16 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 - Improve floor tracking in Rift AR and document the results on different phones.
 - Share a playable web demo alongside an Android release.
 
+<img src="current.svg" width="100%" alt="">
+
 ## GitHub activity
 
-<img src="stats.svg" width="100%" alt="Public repositories, stars, contributions and longest streak in the calendar period">
+<img src="milestones.svg" width="100%" alt="Project milestones — four Android games, Darija controls and a daily GitHub Action">
+
+<img src="stats.svg" width="100%" alt="Public repositories, stars, contributions, longest streak and monthly contributions">
 <img src="snake.svg" width="100%" alt="An animated snake follows active days on my GitHub contribution calendar">
+
+<img src="current.svg" width="100%" alt="">
 
 ## Connect with me
 
@@ -61,5 +77,8 @@ If you try a game, open an issue in its repository. Tell me your phone model, An
 
 ![Profile views](https://komarev.com/ghpvc/?username=Mr-Hamoucha&color=5338ac&label=Profile+views)
 
+<img src="voyage.svg" width="100%" alt="An astronaut floats over neon waves above Benguerir, Morocco">
+
 <img src="footer.svg" width="100%" alt="Mr-Hamoucha · Morocco">
+
 
