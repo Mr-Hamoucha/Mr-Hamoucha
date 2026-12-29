@@ -1,0 +1,23 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/refresh.yml', 'refresh.mjs']
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node refresh.mjs
+      - name: Publish activity cards
+        run: |
+          git add stats.svg snake.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public activity and contribution trail'
+          git push
