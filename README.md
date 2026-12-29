@@ -30,7 +30,7 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 
 <!-- arcade-gallery:start -->
 
-<p align="center"><a href="https://github.com/Mr-Hamoucha/Desert-Rally"><img width="31%" src="Desert-Rally.gif" alt="Desert Rally gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Neon-Drift"><img width="31%" src="Neon-Drift.gif" alt="Neon Drift gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="31%" src="Atlas-en.gif" alt="Atlas Rush gameplay"></a></p>
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Desert-Rally"><img width="31%" src="Desert-Rally.gif?v=2" alt="Desert Rally gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Neon-Drift"><img width="31%" src="Neon-Drift.gif?v=2" alt="Neon Drift gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="31%" src="Atlas-en.gif" alt="Atlas Rush gameplay"></a></p>
 
 <p align="center"><a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="31%" src="Orbit-en.gif" alt="Orbit Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="31%" src="Luma-en.gif" alt="Luma Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="31%" src="Rift4-en.gif" alt="Rift AR gameplay"></a></p>
 
