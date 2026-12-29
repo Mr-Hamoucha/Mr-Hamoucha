@@ -1,0 +1,7 @@
+# Arcade 50
+
+One public game edition per day. Each release includes the game source and an Android test build. The four original games count toward the collection total once each.
+
+| Day | Date in Morocco | Game | Android |
+| --- | --- | --- | --- |
+| 01 | 2026-12-29 | [Neon Drift](https://github.com/Mr-Hamoucha/Neon-Drift) | [APK](https://github.com/Mr-Hamoucha/Neon-Drift/releases/download/arcade50-v1/NeonDrift.apk) |

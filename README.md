@@ -21,6 +21,13 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 
 ## Games you can try
 
+### Arcade 50 · One game per day
+
+<img src="challenge.svg" width="100%" alt="Arcade 50 game collection progress">
+
+[Browse the release log](ARCADE50.md) · New editions support English, French and Arabic.
+
+
 <a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="23%" src="Atlas-card.gif" alt="Atlas-Rush gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="23%" src="Orbit-card.gif" alt="Orbit-Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="23%" src="Luma-card.gif" alt="Luma-Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="23%" src="Rift4-card.gif" alt="Rift-AR gameplay"></a>
 
 *Atlas Rush · Orbit Siege · Luma Grid · Rift AR (training mode)*
@@ -80,5 +87,6 @@ If you try a game, open an issue in its repository. Tell me your phone model, An
 <img src="voyage.svg" width="100%" alt="An astronaut floats over neon waves above Benguerir, Morocco">
 
 <img src="footer.svg" width="100%" alt="Mr-Hamoucha · Morocco">
+
 
 
