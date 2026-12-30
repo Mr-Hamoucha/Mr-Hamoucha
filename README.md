@@ -1,41 +1,32 @@
-<img src="atlas-night.gif" width="100%" alt="Animated night landscape">
-<img src="neon-header.svg" width="100%" alt="MR HAMOUCHA — Developer Universe">
-<img src="typing.svg" width="100%" alt="Digital Development Student · Python Developer · Android Game Creator · Web Development Learner · AI Enthusiast">
+<img src="atlas-night.gif" width="100%" alt="Mr-Hamoucha — Android games and web development in the Atlas Mountains">
+<img src="typing.svg" width="100%" alt="Digital Development Student · Python Developer · Android Game Creator · Web Development Learner · AI Enthusiast · Building Projects with AI">
 
-<table><tr><td width="58%">
+# Hi, I'm Hamza 👋
 
-### 👋 Hello, I'm Mr-Hamoucha
+[Portfolio](#games-you-can-try) · [LinkedIn](https://www.linkedin.com/in/hamza-hraouli-a094a7330/) · [Activity](#github-activity)
 
-Digital Development student from Morocco 🇲🇦. I build Android games, web applications and digital solutions with AI-assisted development.
+<img src="coder.gif" align="right" width="38%" alt="Pixel art of a developer coding at night">
 
-</td><td width="42%"><img src="coder.gif" width="100%" alt="Animated developer workspace"></td></tr></table>
+I'm a Digital Development student at OFPPT in Morocco. I build Android games and web apps.
 
-<p align="center">
-<a href="#games-you-can-try"><img alt="Arcade games" src="https://img.shields.io/badge/ARCADE_GAMES-9b30ff?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-<a href="https://www.linkedin.com/in/hamza-hraouli-a094a7330/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-1566d4?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
-<a href="#github-activity"><img alt="GitHub activity" src="https://img.shields.io/badge/ACTIVITY-6927b8?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-</p>
+I use AI tools to help me build and debug my projects while I learn to code.
 
-## 🚀 Featured projects
+My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm exploring how to make a robot walk around a chair when the phone has only scanned part of the room.
 
-<img src="neon-projects.svg" width="100%" alt="Featured projects">
+<br clear="right">
 
-<table><tr><td><b>M3ANA</b><br>Help · Share · Calculate</td><td><b>Rachid OPT</b><br>Offline fitness app</td><td><b>Correcteur ISTA</b><br>Local exam platform</td><td><a href="https://github.com/Mr-Hamoucha/Rift-AR"><b>Rift AR</b></a><br>Augmented reality</td></tr></table>
+<img src="welcome-en.svg" width="100%" alt="Welcome! An AI robot introduces Hamza and his projects in a terminal.">
 
-## ⚡ Tech stack
-
-<img src="skills.svg" width="100%" alt="Programming technologies">
-<img src="neon-tech.svg" width="100%" alt="Animated technology galaxy">
+<img src="current.svg" width="100%" alt="">
 
 ## Games you can try
 
 ### Arcade 50 + Arcade 365
 
-<img src="neon-roadmap.svg" width="100%" alt="Arcade World: roadmap toward 415 games, daily release scheduled at 18:00 Morocco time.">
-
 <img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/de21fa733112e4437175b1f7bbccd1b6e4c01320/challenge.svg" width="100%" alt="007 / 415 games · 003 / 415 releases">
 
 [Arcade 50 release log](ARCADE50.md) · New editions support English, French and Arabic.
+
 
 <!-- arcade-gallery:start -->
 
@@ -59,32 +50,52 @@ Digital Development student from Morocco 🇲🇦. I build Android games, web ap
 
 <!-- arcade-gallery:end -->
 
-## 🎯 Goals & developer journey
+<img src="current.svg" width="100%" alt="">
 
-<img src="neon-mission.svg" width="100%" alt="Skill tree and mission control: algorithms, Python, SQL, web, Android and automation.">
+## What I work with
 
-<img src="milestones-en.svg" width="100%" alt="Project milestones — offline Android games, three languages and a daily GitHub Action">
+<img src="galaxy.svg" width="100%" alt="Programming skills orbit a rotating 3D MH monogram">
 
-I use AI tools to help build and debug projects while learning to code. My latest AR experiment explores how robots can navigate around real-world objects using a phone camera.
+<img src="skills.svg" width="100%" alt="HTML, CSS, JavaScript, Python, Java, MySQL, SQLite, Git, GitHub, VS Code, ChatGPT and Canvas">
+
+- **Android** · Java, WebView, ARCore and OpenGL ES
+- **Web** · HTML, CSS, JavaScript and Canvas
+- **Coursework** · Python, SQL and algorithms
+
+<img src="current.svg" width="100%" alt="">
+
+## Developer journey
+
+**First year at OFPPT** · I’m studying Digital Development at ISTA. I put my coursework to use by building small games that friends can test on Android.
+
+**Currently learning** · How to break a Python program into functions, model data in SQL and make web interfaces work on small screens.
+
+**2027 goals**
+
+- Publish a Python project with tests and instructions for running it.
+- Improve floor tracking in Rift AR and document the results on different phones.
+- Share a playable web demo alongside an Android release.
+
+<img src="current.svg" width="100%" alt="">
 
 ## GitHub activity
 
-<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/e450279594a3b5e95c2982fa542951b3220bff33/snake.svg" width="100%" alt="An animated snake follows active days on my GitHub contribution calendar">
+<img src="milestones-en.svg" width="100%" alt="Project milestones — offline Android games, three languages and a daily GitHub Action">
 
 <img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/main/stats.svg?v=monthly" width="100%" alt="Public repositories, stars, contributions, longest streak and monthly contributions">
+<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/e450279594a3b5e95c2982fa542951b3220bff33/snake.svg" width="100%" alt="An animated snake follows active days on my GitHub contribution calendar">
 
-<img src="neon-matrix.svg" width="100%" alt="Animated neon matrix code — create, learn, innovate.">
+<img src="current.svg" width="100%" alt="">
 
 ## Connect with me
 
-<p align="center">
-<a href="https://github.com/Mr-Hamoucha?tab=repositories"><img alt="All repositories" src="https://img.shields.io/badge/REPOSITORIES-7d39dd?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-<a href="https://www.linkedin.com/in/hamza-hraouli-a094a7330/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-1566d4?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/hamza-hraouli-a094a7330/) · [Game portfolio](#games-you-can-try) · [All public repositories](https://github.com/Mr-Hamoucha?tab=repositories)
 
-If you try a game, open an issue in its repository with your phone model, Android version and feedback.
+If you try a game, open an issue in its repository. Tell me your phone model, Android version and what happened so I can reproduce it.
 
-![Profile views](https://komarev.com/ghpvc/?username=Mr-Hamoucha&color=ad42fa&label=Profile+views)
+![Profile views](https://komarev.com/ghpvc/?username=Mr-Hamoucha&color=5338ac&label=Profile+views)
 
-<img src="voyage-en.svg" width="100%" alt="Animated space journey">
+<img src="voyage-en.svg" width="100%" alt="An astronaut floats over neon waves above Morocco">
+
 <img src="footer.svg" width="100%" alt="Mr-Hamoucha · Morocco">
+
