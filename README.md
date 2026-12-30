@@ -95,7 +95,7 @@ If you try a game, open an issue in its repository. Tell me your phone model, An
 
 ![Profile views](https://komarev.com/ghpvc/?username=Mr-Hamoucha&color=5338ac&label=Profile+views)
 
-<img src="voyage-en.svg" width="100%" alt="An astronaut floats over neon waves above Morocco">
+<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/095629dc159f27a615d2af84ce027c32b665cc22/voyage-en.svg" width="100%" alt="An astronaut floats over neon waves above Morocco">
 
 <img src="footer.svg" width="100%" alt="Mr-Hamoucha · Morocco">
 
