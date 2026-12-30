@@ -6,3 +6,4 @@ One public game edition per day. Each release includes the game source and an An
 | --- | --- | --- | --- |
 | 01 | 2026-12-29 | [Neon Drift](https://github.com/Mr-Hamoucha/Neon-Drift) | [APK](https://github.com/Mr-Hamoucha/Neon-Drift/releases/download/arcade50-v1/NeonDrift.apk) |
 | 02 | 2026-12-29 | [Desert Rally](https://github.com/Mr-Hamoucha/Desert-Rally) | [APK](https://github.com/Mr-Hamoucha/Desert-Rally/releases/download/arcade50-v1/DesertRally.apk) |
+| 03 | 2026-12-30 | [Cyber Moto](https://github.com/Mr-Hamoucha/Cyber-Moto) | [APK](https://github.com/Mr-Hamoucha/Cyber-Moto/releases/download/arcade50-v1/CyberMoto.apk) |
