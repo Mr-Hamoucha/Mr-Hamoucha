@@ -83,7 +83,7 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 <img src="milestones-en.svg" width="100%" alt="Project milestones — offline Android games, three languages and a daily GitHub Action">
 
 <img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/main/stats.svg?v=monthly" width="100%" alt="Public repositories, stars, contributions, longest streak and monthly contributions">
-<img src="snake.svg" width="100%" alt="An animated snake follows active days on my GitHub contribution calendar">
+<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/c2f6453d2bbe2e03e83fd4f28045f80d324e03b6/snake.svg" width="100%" alt="An animated snake follows active days on my GitHub contribution calendar">
 
 <img src="current.svg" width="100%" alt="">
 
