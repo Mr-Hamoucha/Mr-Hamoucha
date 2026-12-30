@@ -1,9 +1,14 @@
-<img src="neon-header.svg" width="100%" alt="MR HAMOUCHA — Developer Universe: Code, Games, AI, Apps and Systems">
+<img src="atlas-night.gif" width="100%" alt="Animated night landscape">
+<img src="neon-header.svg" width="100%" alt="MR HAMOUCHA — Developer Universe">
 <img src="typing.svg" width="100%" alt="Digital Development Student · Python Developer · Android Game Creator · Web Development Learner · AI Enthusiast">
 
-<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/e450279594a3b5e95c2982fa542951b3220bff33/snake.svg" width="100%" alt="An animated snake follows active days on my GitHub contribution calendar">
+<table><tr><td width="58%">
 
-<img src="neon-about.svg" width="100%" alt="Hamza from Morocco, first-year Digital Development student at ISTA. Android games, web apps and AI-assisted development.">
+### 👋 Hello, I'm Mr-Hamoucha
+
+Digital Development student from Morocco 🇲🇦. I build Android games, web applications and digital solutions with AI-assisted development.
+
+</td><td width="42%"><img src="coder.gif" width="100%" alt="Animated developer workspace"></td></tr></table>
 
 <p align="center">
 <a href="#games-you-can-try"><img alt="Arcade games" src="https://img.shields.io/badge/ARCADE_GAMES-9b30ff?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
@@ -11,8 +16,16 @@
 <a href="#github-activity"><img alt="GitHub activity" src="https://img.shields.io/badge/ACTIVITY-6927b8?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
-<img src="neon-tech.svg" width="100%" alt="Tech galaxy: Python, JavaScript, HTML, CSS, Java, SQL, Git and VS Code.">
-<img src="neon-projects.svg" width="100%" alt="Project galaxy: M3ANA, Rachid OPT, local exam corrector, Arcade and Rift AR.">
+## 🚀 Featured projects
+
+<img src="neon-projects.svg" width="100%" alt="Featured projects">
+
+<table><tr><td><b>M3ANA</b><br>Help · Share · Calculate</td><td><b>Rachid OPT</b><br>Offline fitness app</td><td><b>Correcteur ISTA</b><br>Local exam platform</td><td><a href="https://github.com/Mr-Hamoucha/Rift-AR"><b>Rift AR</b></a><br>Augmented reality</td></tr></table>
+
+## ⚡ Tech stack
+
+<img src="skills.svg" width="100%" alt="Programming technologies">
+<img src="neon-tech.svg" width="100%" alt="Animated technology galaxy">
 
 ## Games you can try
 
@@ -46,7 +59,7 @@
 
 <!-- arcade-gallery:end -->
 
-## Developer journey
+## 🎯 Goals & developer journey
 
 <img src="neon-mission.svg" width="100%" alt="Skill tree and mission control: algorithms, Python, SQL, web, Android and automation.">
 
@@ -55,6 +68,8 @@
 I use AI tools to help build and debug projects while learning to code. My latest AR experiment explores how robots can navigate around real-world objects using a phone camera.
 
 ## GitHub activity
+
+<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/e450279594a3b5e95c2982fa542951b3220bff33/snake.svg" width="100%" alt="An animated snake follows active days on my GitHub contribution calendar">
 
 <img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/main/stats.svg?v=monthly" width="100%" alt="Public repositories, stars, contributions, longest streak and monthly contributions">
 
