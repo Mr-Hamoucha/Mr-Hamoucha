@@ -23,23 +23,24 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 
 ### Arcade 50 + Arcade 365
 
-<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/de21fa733112e4437175b1f7bbccd1b6e4c01320/challenge.svg" width="100%" alt="007 / 415 games · 003 / 415 releases">
+<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/bd7ace4451f6d5288c54298cc34355f7016d058e/challenge.svg" width="100%" alt="008 / 415 games · 004 / 415 releases">
 
 [Arcade 50 release log](ARCADE50.md) · New editions support English, French and Arabic.
 
 
 <!-- arcade-gallery:start -->
 
-<p align="center"><a href="https://github.com/Mr-Hamoucha/Cyber-Moto"><img width="31%" src="Cyber-Moto.gif" alt="Cyber Moto gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Desert-Rally"><img width="31%" src="Desert-Rally.gif?v=2" alt="Desert Rally gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Neon-Drift"><img width="31%" src="Neon-Drift.gif?v=2" alt="Neon Drift gameplay"></a></p>
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Highway-Escape"><img width="31%" src="Highway-Escape.gif" alt="Highway Escape gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Cyber-Moto"><img width="31%" src="Cyber-Moto.gif" alt="Cyber Moto gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Desert-Rally"><img width="31%" src="Desert-Rally.gif?v=2" alt="Desert Rally gameplay"></a></p>
 
-<p align="center"><a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="31%" src="Atlas-en.gif" alt="Atlas Rush gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="31%" src="Orbit-en.gif" alt="Orbit Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="31%" src="Luma-en.gif" alt="Luma Grid gameplay"></a></p>
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Neon-Drift"><img width="31%" src="Neon-Drift.gif?v=2" alt="Neon Drift gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="31%" src="Atlas-en.gif" alt="Atlas Rush gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="31%" src="Orbit-en.gif" alt="Orbit Siege gameplay"></a></p>
 
-<p align="center"><a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="31%" src="Rift4-en.gif" alt="Rift AR gameplay"></a></p>
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="31%" src="Luma-en.gif" alt="Luma Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="31%" src="Rift4-en.gif" alt="Rift AR gameplay"></a></p>
 
 *Tap a preview to open the project. Rift AR shows training mode.*
 
 | Android game | How it plays | Download |
 | --- | --- | --- |
+| [Highway Escape](https://github.com/Mr-Hamoucha/Highway-Escape) | Tap the open lane to pass each roadblock. | [APK](https://github.com/Mr-Hamoucha/Highway-Escape/releases/download/arcade50-v1/HighwayEscape.apk) |
 | [Cyber Moto](https://github.com/Mr-Hamoucha/Cyber-Moto) | Tap to jump over barriers. Double jump in midair. | [APK](https://github.com/Mr-Hamoucha/Cyber-Moto/releases/download/arcade50-v1/CyberMoto.apk) |
 | [Desert Rally](https://github.com/Mr-Hamoucha/Desert-Rally) | Drag to collect yellow flags. Avoid the red rocks. | [APK](https://github.com/Mr-Hamoucha/Desert-Rally/releases/download/arcade50-v1/DesertRally.apk) |
 | [Neon Drift](https://github.com/Mr-Hamoucha/Neon-Drift) | Steer by dragging through the bends. Stay on the road. | [APK](https://github.com/Mr-Hamoucha/Neon-Drift/releases/download/arcade50-v1/NeonDrift.apk) |
