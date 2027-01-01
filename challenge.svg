@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="100" viewBox="0 0 780 100">
 <defs><linearGradient id="g"><stop stop-color="#60e9ff"/><stop offset="1" stop-color="#6bf3c2"/></linearGradient></defs>
 <rect width="780" height="100" rx="16" fill="#09112b"/>
-<g font-family="monospace" font-size="22" fill="#78fadd"><text x="24" y="37">008 / 415 GAMES</text><text x="754" y="37" text-anchor="end" fill="#d4c5ff">004 / 415 RELEASES</text></g>
+<g font-family="monospace" font-size="22" fill="#78fadd"><text x="24" y="37">009 / 415 GAMES</text><text x="754" y="37" text-anchor="end" fill="#d4c5ff">005 / 415 RELEASES</text></g>
 <rect x="24" y="59" width="730" height="13" rx="6" fill="#24375e"/>
-<rect x="24" y="59" width="14.07" height="13" rx="6" fill="url(#g)"><animate attributeName="width" values="0;14.07;14.07" dur="1.6s" fill="freeze"/></rect>
-<circle cx="38.07" cy="65.5" r="5" fill="white"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle></svg>
+<rect x="24" y="59" width="15.83" height="13" rx="6" fill="url(#g)"><animate attributeName="width" values="0;15.83;15.83" dur="1.6s" fill="freeze"/></rect>
+<circle cx="39.83" cy="65.5" r="5" fill="white"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle></svg>
