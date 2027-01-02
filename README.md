@@ -23,23 +23,26 @@ My latest experiment is [Rift AR](https://github.com/Mr-Hamoucha/Rift-AR). I'm e
 
 ### Arcade 50 + Arcade 365
 
-<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/d2b90a35d7aedc7d9745b118d9efd7e5ab74b743/challenge.svg" width="100%" alt="009 / 415 games · 005 / 415 releases">
+<img src="https://raw.githubusercontent.com/Mr-Hamoucha/Mr-Hamoucha/2ac9146be7a7e9b57d215985a3c5e881abc2a7d8/challenge.svg" width="100%" alt="010 / 415 games · 006 / 415 releases">
 
 [Arcade 50 release log](ARCADE50.md) · New editions support English, French and Arabic.
 
 
 <!-- arcade-gallery:start -->
 
-<p align="center"><a href="https://github.com/Mr-Hamoucha/Shadow-Strike"><img width="31%" src="Shadow-Strike.gif" alt="Shadow Strike gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Highway-Escape"><img width="31%" src="Highway-Escape.gif" alt="Highway Escape gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Cyber-Moto"><img width="31%" src="Cyber-Moto.gif" alt="Cyber Moto gameplay"></a></p>
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Zombie-Outbreak"><img width="31%" src="Zombie-Outbreak.gif" alt="Zombie Outbreak gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Shadow-Strike"><img width="31%" src="Shadow-Strike.gif" alt="Shadow Strike gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Highway-Escape"><img width="31%" src="Highway-Escape.gif" alt="Highway Escape gameplay"></a></p>
 
-<p align="center"><a href="https://github.com/Mr-Hamoucha/Desert-Rally"><img width="31%" src="Desert-Rally.gif?v=2" alt="Desert Rally gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Neon-Drift"><img width="31%" src="Neon-Drift.gif?v=2" alt="Neon Drift gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="31%" src="Atlas-en.gif" alt="Atlas Rush gameplay"></a></p>
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Cyber-Moto"><img width="31%" src="Cyber-Moto.gif" alt="Cyber Moto gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Desert-Rally"><img width="31%" src="Desert-Rally.gif?v=2" alt="Desert Rally gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Neon-Drift"><img width="31%" src="Neon-Drift.gif?v=2" alt="Neon Drift gameplay"></a></p>
 
-<p align="center"><a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="31%" src="Orbit-en.gif" alt="Orbit Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="31%" src="Luma-en.gif" alt="Luma Grid gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="31%" src="Rift4-en.gif" alt="Rift AR gameplay"></a></p>
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Atlas-Rush"><img width="31%" src="Atlas-en.gif" alt="Atlas Rush gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Orbit-Siege"><img width="31%" src="Orbit-en.gif" alt="Orbit Siege gameplay"></a> <a href="https://github.com/Mr-Hamoucha/Luma-Grid"><img width="31%" src="Luma-en.gif" alt="Luma Grid gameplay"></a></p>
+
+<p align="center"><a href="https://github.com/Mr-Hamoucha/Rift-AR"><img width="31%" src="Rift4-en.gif" alt="Rift AR gameplay"></a></p>
 
 *Tap a preview to open the project. Rift AR shows training mode.*
 
 | Android game | How it plays | Download |
 | --- | --- | --- |
+| [Zombie Outbreak](https://github.com/Mr-Hamoucha/Zombie-Outbreak) | Tap the approaching monsters twice to defend the gate. | [APK](https://github.com/Mr-Hamoucha/Zombie-Outbreak/releases/download/arcade50-v1/ZombieOutbreak.apk) |
 | [Shadow Strike](https://github.com/Mr-Hamoucha/Shadow-Strike) | Tap only the masked red targets before they fade. | [APK](https://github.com/Mr-Hamoucha/Shadow-Strike/releases/download/arcade50-v1/ShadowStrike.apk) |
 | [Highway Escape](https://github.com/Mr-Hamoucha/Highway-Escape) | Tap the open lane to pass each roadblock. | [APK](https://github.com/Mr-Hamoucha/Highway-Escape/releases/download/arcade50-v1/HighwayEscape.apk) |
 | [Cyber Moto](https://github.com/Mr-Hamoucha/Cyber-Moto) | Tap to jump over barriers. Double jump in midair. | [APK](https://github.com/Mr-Hamoucha/Cyber-Moto/releases/download/arcade50-v1/CyberMoto.apk) |
